@@ -2,7 +2,7 @@
 
 **`Estudante de ADS`**
 
-Me chamo Deivesson Ferreira, tenho 20 anos e sou natural de Maceió. Sou formado em Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia, com foco em criar soluções que automatizam processos e resolvem problemas reais.
+Me chamo Deivesson Ferreira, tenho 20 anos . Sou formado em Análise e Desenvolvimento de Sistemas, com foco em criar soluções que automatizam processos e resolvem problemas reais.
 
 No meu dia a dia, construo aplicações, APIs e web scrapers utilizando o ecossistema JavaScript, Node.js e TypeScript, além de desenvolver automações, lógicas estruturadas e jogos com Python. Tenho forte interesse em arquitetura de software, aplicando boas práticas de versionamento, Docker e CI/CD para entregar projetos com qualidade e segurança.
 
