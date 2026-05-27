@@ -2,7 +2,11 @@
 
 **`Estudante de ADS`**
 
-Me chamo Deivesson Ferreira, tenho 19 anos e sou natural de Maceió. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na FACINT. Sou apaixonado por tecnologia e estou começando minha jornada no ramo da programação. Meus estudos estão atualmente focados em JavaScript.
+Me chamo Deivesson Ferreira, tenho 20 anos e sou natural de Maceió. Sou formado em Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia, com foco em criar soluções que automatizam processos e resolvem problemas reais.
+
+No meu dia a dia, construo aplicações, APIs e web scrapers utilizando o ecossistema JavaScript, Node.js e TypeScript, além de desenvolver automações, lógicas estruturadas e jogos com Python. Tenho forte interesse em arquitetura de software, aplicando boas práticas de versionamento, Docker e CI/CD para entregar projetos com qualidade e segurança.
+
+Sinta-se à vontade para explorar meus repositórios!
 <p align="left">
   
 ---
